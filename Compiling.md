@@ -15,8 +15,6 @@ Compiling is done using CMake.
 CMAKE_BUILD_TYPE can be one of the following:
 * Debug
 * Release
-* RelWithDebInfo 
-* MinSizeRel
 * None
 
 BUILD_SHARED_LIBS can be set to 1 for building shared libraries. 0 Will build static.
