@@ -18,3 +18,4 @@ CMAKE_BUILD_TYPE can be one of the following:
 * None
 
 BUILD_SHARED_LIBS can be set to 1 for building shared libraries. 0 Will build static.
+CMAKE_INSTALL_PREFIX can be set to tell where the headers and libraries should be installed (lib/include subdirs). Eg. -DCMAKE_INSTALL_PREFIX=/usr/local/
