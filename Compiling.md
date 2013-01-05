@@ -2,7 +2,9 @@
 
 Compiling is done using CMake.
 
-## MSYS/Mingw
+## Platforms
+
+### MSYS/Mingw
 
 1. `mkdir build`
 2. `cd build`
