@@ -8,7 +8,7 @@ Compiling is done using CMake.
 
 1. `mkdir build`
 2. `cd build`
-3. `cmake -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=0 ..`
+3. `cmake -G "MSYS Makefiles" -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=0 ..`
 
 ## About CMake arguments
 
