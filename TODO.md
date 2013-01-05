@@ -1,4 +1,6 @@
 What still needs to be done ?
-* CMAKE build system. Makefile is clumsy.
+* Better CMAKE build system (Installation etc.)
 * Encoder for VGA images
-* Encoder for sprite images
+* Encoder for sprite images (Not quite done)
+* Font reading/writing
+* Language file reading/writing
